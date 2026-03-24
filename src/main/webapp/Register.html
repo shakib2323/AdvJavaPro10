@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!--<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Insert title here</title>
+</head>
+<body>
+      <center>
+		  <h1>
+			  <form action="reg" method="post"><br><br>
+			  <label><u>Enter User Details</u></label><br><br>
+			  User_Name<input type="text" name="uname"><br><br>
+			  Password<input type="password" name="upwd"><br><br>
+			  User_First_Name<input type="text" name="ufname"><br><br>
+			  User_Last_Name<input type="text" name="ulname"><br><br>
+			  User_Mail_Id<input type="text" name="umail"><br><br>
+			  User_Phone<input type="text" name="uphone"><br><br>
+			  <input type="submit" value="Register"><br><br>
+			  
+			  
+			  </form>
+		  </h1>
+	  </center>
+</body>
+</html>-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>User Registration</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    
+    :root{--bg:#f4f7fb;--card:#fff;--accent:#2563eb;--accent-2:#1e40af;--muted:#6b7280;--shadow:0 6px 18px rgba(16,24,40,0.08);--radius:12px;--gap:14px;--input-h:44px;--max-width:520px;--font-sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial}
+    *{box-sizing:border-box}html,body{height:100%}body{margin:0;font-family:var(--font-sans);background:linear-gradient(180deg,#eef2ff 0%,var(--bg) 100%);color:#111827;display:flex;align-items:center;justify-content:center;padding:32px;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+    .form-card{width:100%;max-width:var(--max-width);background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px;border:1px solid rgba(15,23,42,0.04)}
+    .form-card h1{margin:0 0 8px 0;font-size:20px;letter-spacing:0.2px}
+    .form-card p.lead{margin:0 0 18px 0;color:var(--muted);font-size:13px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap)}
+    .form-grid .full{grid-column:1/-1}
+    label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+    input[type="text"],input[type="password"],input[type="email"],input[type="tel"]{width:100%;height:var(--input-h);padding:8px 12px;border-radius:8px;border:1px solid rgba(15,23,42,0.08);background:linear-gradient(180deg,#fff,#fbfdff);outline:none;font-size:14px;color:#0f172a;transition:box-shadow .15s ease,border-color .15s ease,transform .06s ease}
+    input::placeholder{color:#9ca3af}
+    input:focus{border-color:var(--accent);box-shadow:0 6px 18px rgba(37,99,235,0.12);transform:translateY(-1px)}
+    .btn{display:inline-block;border:0;padding:12px 18px;height:48px;font-size:15px;border-radius:10px;cursor:pointer;background:linear-gradient(180deg,var(--accent),var(--accent-2));color:#fff;box-shadow:0 8px 20px rgba(37,99,235,0.18);transition:transform .12s ease,box-shadow .12s ease}
+    .btn:active{transform:translateY(1px)}.btn:focus{outline:3px solid rgba(37,99,235,0.18);outline-offset:2px}
+    .small{font-size:12px;color:var(--muted);margin-top:10px}
+    @media (max-width:640px){.form-grid{grid-template-columns:1fr}body{padding:18px}}
+  </style>
+</head>
+<body>
+  <main class="form-card" role="main" aria-labelledby="reg-title">
+    <h1 id="reg-title">Create an account</h1>
+    <p class="lead">Enter your details below to register. </p>
+
+    <form action="reg" method="post" novalidate>
+      <div class="form-grid">
+        <div class="full">
+          <label for="uname">User Name</label>
+          <input id="uname" name="uname" type="text" placeholder="username" required>
+        </div>
+
+        <div>
+          <label for="upwd">Password</label>
+          <input id="upwd" name="upwd" type="password" placeholder="••••••••" required>
+        </div>
+
+        <div>
+          <label for="umail">Email</label>
+          <input id="umail" name="umail" type="email" placeholder="you@example.com" required>
+        </div>
+
+        <div>
+          <label for="ufname">First Name</label>
+          <input id="ufname" name="ufname" type="text" placeholder="First name" required>
+        </div>
+
+        <div>
+          <label for="ulname">Last Name</label>
+          <input id="ulname" name="ulname" type="text" placeholder="Last name" required>
+        </div>
+
+        <div>
+          <label for="uphone">Phone</label>
+          <input id="uphone" name="uphone" type="tel" placeholder="+91 98765 43210" part="[0-9]{10}">
+        </div>
+
+        <div class="full" style="display:flex;align-items:center;gap:12px;margin-top:6px;">
+          <button class="btn" type="submit">Register</button>
+          <span class="small">By registering you agree to our terms.</span>
+        </div>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
